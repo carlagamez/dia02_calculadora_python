@@ -1,0 +1,202 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# Día 2 — Programas interactivos en Python\n",
+        "\n",
+        "Hoy aprenderé:\n",
+        "\n",
+        "- Cómo pedir datos al usuario con input()\n",
+        "- Cómo convertir texto en números\n",
+        "- Cómo hacer operaciones matemáticas\n",
+        "- Crear una calculadora básica\n",
+        "\n",
+        "Reto: 100 días programando  \n",
+        "Día: 2/100\n"
+      ],
+      "metadata": {
+        "id": "Xyi_K30vIn5S"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## input()\n",
+        "\n",
+        "La función `input()` permite que el usuario escriba información.\n",
+        "Todo lo que entra por input es texto (string), aunque parezca un número.\n",
+        "\n",
+        "Por eso muchas veces necesitamos convertirlo.\n"
+      ],
+      "metadata": {
+        "id": "4hJ-3G8fIqjZ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nombre = input(\"¿Cómo te llamas?\")\n",
+        "\n",
+        "print(\"HOLA\", nombre, \"encantada de conocerte\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Mexf8wvwIonD",
+        "outputId": "c455da59-8caa-484f-fa01-7d591393d788"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "¿Cómo te llamas?Carla\n",
+            "HOLA Carla encantada de conocerte\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Explicación\n",
+        "\n",
+        "Aquí uso `input()` para pedir el nombre.\n",
+        "Lo que escribo se guarda en la variable `nombre`.\n",
+        "Luego lo muestro con `print()`.\n"
+      ],
+      "metadata": {
+        "id": "pb5CUl3cI_tJ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "edad = input(\"¿Cuántos años tienes?\")\n",
+        "\n",
+        "edad = int(edad)\n",
+        "\n",
+        "print(\"Este año cumples\", edad + 1)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "uxocyGglJCII",
+        "outputId": "3c679bfc-368a-4c02-a7b8-df1e52675e06"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "¿Cuántos años tienes?30\n",
+            "Este año cumples 31\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Convertir texto a número\n",
+        "\n",
+        "`input()` siempre devuelve texto.\n",
+        "Con `int()` convierto ese texto en número para poder sumar.\n"
+      ],
+      "metadata": {
+        "id": "77u3VnIIJdaA"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numero1 = input(\"Introduce el primer número: \")\n",
+        "numero2 = input(\"Introduce el segundo número: \")\n",
+        "\n",
+        "numero1 = float(numero1)\n",
+        "numero2 = float(numero2)\n",
+        "\n",
+        "suma = numero1 + numero2\n",
+        "resta = numero1 - numero2\n",
+        "multiplicacion = numero1 * numero2\n",
+        "division = numero1 / numero2\n",
+        "\n",
+        "print(\"Suma:\", suma)\n",
+        "print(\"Resta:\", resta)\n",
+        "print(\"Multiplicación:\", multiplicacion)\n",
+        "print(\"Divisio:\", division)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Necza2J9JeCR",
+        "outputId": "d2d39a37-e0ee-4f1a-efc0-9644ca002f87"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Introduce el primer número: 2\n",
+            "Introduce el segundo número: 5\n",
+            "Suma: 7.0\n",
+            "Resta: -3.0\n",
+            "Multiplicación: 10.0\n",
+            "Divisio: 0.4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Mini proyecto: Calculadora\n",
+        "\n",
+        "He creado una calculadora que:\n",
+        "\n",
+        "- pide dos números\n",
+        "- los convierte a float\n",
+        "- realiza las 4 operaciones básicas\n",
+        "\n",
+        "Esto me ha ayudado a entender:\n",
+        "\n",
+        "- input()\n",
+        "- int() y float()\n",
+        "- operaciones matemáticas\n"
+      ],
+      "metadata": {
+        "id": "P84gI_LNKgdI"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "zB80ItQ4KhNs"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
